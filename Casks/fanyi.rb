@@ -1,6 +1,6 @@
 cask "fanyi" do
-  version "2.2"
-  sha256 "130a651b452bf88873ce1b24f6fff975293d31e1ff427ab65a11d4bc5f79dad0"
+  version "2.2.1"
+  sha256 "05ce0fd447a9732aae6470e9a861f37d1dbe0b1a756f14e73ca82fa422a9e321"
 
   url "https://github.com/tianyaphoto/fanyi/releases/download/v#{version}/Fanyi.zip"
   name "Fanyi"
